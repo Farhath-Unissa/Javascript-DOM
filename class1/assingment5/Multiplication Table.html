@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Multiplication Table</title>
+        <style>
+            table {
+                border-collapse: collapse;
+                width: 50%;
+                margin: 20px auto; 
+                text-align: center; 
+                font-family: Arial, sans-serif;
+            }
+            th, td {
+                border: 1px solid black;
+                padding: 10px;           
+            }
+        </style>
+    </head>
+    <body>
+
+        <table id="multiplicationTable">
+        </table>
+
+        <script>
+            const table = document.getElementById("multiplicationTable");
+            const headerRow = document.createElement("tr");
+            const th1 = document.createElement("th");
+            th1.innerText = "Number";
+            const th2 = document.createElement("th");
+            th2.innerText = "x5 Result";
+            headerRow.appendChild(th1);
+            headerRow.appendChild(th2);
+            table.appendChild(headerRow);
+            for (let i = 1; i <= 10; i++) {
+                const row = document.createElement("tr");
+
+                const tdNumber = document.createElement("td");
+                tdNumber.innerText = i;
+
+                const tdResult = document.createElement("td");
+                tdResult.innerText = i * 5;
+
+                row.appendChild(tdNumber);
+                row.appendChild(tdResult);
+
+                table.appendChild(row);
+            }
+        </script>
+    </body>
+</html>

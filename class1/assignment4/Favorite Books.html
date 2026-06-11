@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Favorite Books</title>
+</head>
+<body>
+
+  <ul id="bookList">
+    <!-- List of books will appear here -->
+  </ul>
+
+  <script>
+        let books = ["Book A", "Book B", "Book C", "Book D", "Book E"];
+        const bookList = document.getElementById("bookList");
+            for (let i=0; i < books.length; i++){
+                const li = document.createElement("li");
+                li.innerText = books[i];
+                bookList.appendChild(li);
+            }
+  </script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Image Gallery</title>
+    </head>
+    <body>
+        <img id="mainImage" src="DOM/image1.jfif" alt="First Image" width="300">
+        <p id="caption">This is image 1!</p>
+        <script>
+            const img= document.getElementById("mainImage");
+            const caption=document.getElementById("caption");
+            img.src="image 2.jfif";
+            caption.innerText = "This is image 2!";
+            caption.style.color = "teal";
+        </script>
+    </body>
+</html>
